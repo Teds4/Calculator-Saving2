@@ -1,0 +1,11 @@
+[build]
+  command = ""
+  publish = "./"
+
+[[edge_functions]]
+  path = "/editData.html"
+  function = "gate"
+
+[[edge_functions]]
+  path = "/login.html"
+  function = "gate"
